@@ -1,5 +1,30 @@
 # Changelog
 
+## [0.2.6](https://github.com/meysam81/terraform-modules/compare/v0.2.5...v0.2.6) (2026-12-09)
+
+
+### Bug Fixes
+
+* **ci:** make kubescape's SARIF readable before uploading it ([#40](https://github.com/meysam81/terraform-modules/issues/40)) ([0d3915b](https://github.com/meysam81/terraform-modules/commit/0d3915b6418affc07abd04576d12c9a1db4f2d2a))
+
+
+### Build & Dependencies
+
+* **deps:** update actions/checkout action to v7 ([#35](https://github.com/meysam81/terraform-modules/issues/35)) ([0521640](https://github.com/meysam81/terraform-modules/commit/0521640589b22bd117bc574d1a5e10b71330e7d5))
+* **deps:** update actions/configure-pages action to v6 ([#32](https://github.com/meysam81/terraform-modules/issues/32)) ([362efb8](https://github.com/meysam81/terraform-modules/commit/362efb8e198cfa5cdec3975045794596145d1396))
+* **deps:** update actions/setup-python action to v7 ([#36](https://github.com/meysam81/terraform-modules/issues/36)) ([5ea1de6](https://github.com/meysam81/terraform-modules/commit/5ea1de649fd4e63c66a2c49c20be0cc0119a4db8))
+* **deps:** update opentofu/setup-opentofu action to v2 ([#31](https://github.com/meysam81/terraform-modules/issues/31)) ([5a2348d](https://github.com/meysam81/terraform-modules/commit/5a2348dd5006db402dee489044f3506daf5f3c4d))
+
+
+### CI
+
+* renovate on the shared preset, release with release-please instead of semantic-release ([#38](https://github.com/meysam81/terraform-modules/issues/38)) ([1d15b92](https://github.com/meysam81/terraform-modules/commit/1d15b920da5f0cd89f9046fe957c3fd9e9c2d08c))
+
+
+### Documentation
+
+* rewrite the README top, list the modules, add SECURITY.md ([#41](https://github.com/meysam81/terraform-modules/issues/41)) ([f1dee9c](https://github.com/meysam81/terraform-modules/commit/f1dee9ce8d8db1e59979e94dc645f4c35f9a064a))
+
 ## [0.2.2](https://github.com/meysam81/terraform-modules/compare/v0.2.1...v0.2.2) (2024-12-17)
 
 
